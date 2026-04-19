@@ -1,0 +1,13 @@
+add_executable(
+    image_processor
+    image_processor.cpp
+    image_processor.h
+    image_parsing.cpp
+    crop_filter.cpp
+    edge_filter.cpp
+    gauss_filter.cpp
+    gs_filter.cpp
+    matrix_filter.cpp
+    neg_filter.cpp
+    whirl_filter.cpp
+)
